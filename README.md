@@ -52,8 +52,9 @@ Desarrollarme profesionalmente en el área de **algoritmos e inteligencia artifi
 
 ## 📫 Contacto
 
-GitHub: https://github.com/TU-USUARIO  
-Correo: TU-CORREO
+GitHub: https://github.com/lahernandezt-lab)
+
+Correo: lahernandezt@unal.edu.co
 
 ---
 
