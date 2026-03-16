@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hola, soy Laura Valentina Hernández Torres 👋
 
-<!--
-**lahernandezt-lab/lahernandezt-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería de Sistemas en la Universidad Nacional de Colombia.
 
-Here are some ideas to get you started:
+💻 Interesada en algoritmos, C++ e inteligencia artificial.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Me gusta resolver problemas complejos usando programación, matemáticas y pensamiento lógico.
+
+---
+
+## 👩‍💻 Sobre mí
+
+Soy estudiante de ingeniería con interés en:
+
+- Algoritmos y estructuras de datos
+- Inteligencia Artificial
+- Optimización de programas
+- Programación en C++
+
+Me gusta entender los problemas desde su base matemática y diseñar soluciones eficientes.
+
+---
+
+## ⚙️ Tecnologías
+
+**Lenguajes**
+
+- C++
+- Java
+- Python
+
+**Herramientas**
+
+- Git
+- GitHub
+- Linux
+
+**Áreas de interés**
+
+- Algoritmos
+- Inteligencia Artificial
+- Estructuras de datos
+- Programación competitiva
+
+---
+
+## 🎯 Objetivo
+
+Desarrollarme profesionalmente en el área de **algoritmos e inteligencia artificial**, participando en la creación de sistemas inteligentes y eficientes.
+
+---
+
+## 📫 Contacto
+
+GitHub: https://github.com/TU-USUARIO  
+Correo: TU-CORREO
+
+---
+
+✨ Siempre aprendiendo y mejorando.
