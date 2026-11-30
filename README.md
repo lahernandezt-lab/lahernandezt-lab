@@ -59,14 +59,11 @@ Breve descripción de qué problema resuelve y cuál fue tu aporte.
 - Estructuras de datos eficientes
 - Pruebas y optimización
 
-🔗 [Ver repositorio](https://github.com/tu-usuario/tu-proyecto)
 
 ### 🔹 Nombre del proyecto 2
 Breve descripción del proyecto.
 
 **Tecnologías:** Python · Inteligencia Artificial
-
-🔗 [Ver repositorio](https://github.com/tu-usuario/tu-proyecto)
 
 ---
 
@@ -78,7 +75,7 @@ Desarrollarme en el área de **algoritmos e inteligencia artificial**, participa
 
 ## 📫 Contacto
 
-📧 **Correo personal:** [tu-correo@gmail.com](mailto:tu-correo@gmail.com)
-🎓 **Correo institucional:** [tu-usuario@unal.edu.co](mailto:tu-usuario@unal.edu.co)
-💼 **LinkedIn:** [linkedin.com/in/tu-perfil](https://www.linkedin.com/in/tu-perfil/)
-🐙 **GitHub:** [github.com/tu-usuario](https://github.com/tu-usuario)
+📧 **Correo personal:** [lauracadenas137@gmail.com](mailto:lauracadenas137@gmail.com)
+🎓 **Correo institucional:** [lahernandezt@unal.edu.co](mailto:lahernandezt@unal.edu.co)
+💼 **LinkedIn:** [Laura Valentina Hernández Torres](https://www.linkedin.com/in/laura-valentina-hern%C3%A1ndez-torres-bb5058213/)
+🐙 **GitHub:** [lahernandezt-lab](https://github.com/lahernandezt-lab)
